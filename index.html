@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SantaFé Barbearia — Barbearia em Sorocaba - SP | Agende pelo WhatsApp</title>
+<meta name="description" content="SantaFé Barbearia em Sorocaba - SP. Barbearia do Jardim Planalto — agende e venha Agende seu horário pelo WhatsApp.">
+<style>
+:root{--bg:#040405;--surface:#131316;--surface2:#1c1c1f;--line:#26262a;--text:#e4e1e0;--muted:#837c86;--brown:#5c453b;--terra:#995f45;--amber:#eca31a;--yellow:#ffd400;}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Poppins','Avenir Next','Segoe UI',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+header{padding:44px 20px 8px;max-width:860px;margin:0 auto}
+.hello{color:var(--muted);font-size:.95rem;font-weight:600}
+header h1{font-size:2.4rem;line-height:1.12;font-weight:800;letter-spacing:-.5px;margin:8px 0 10px}
+header h1 span{color:var(--amber)}
+header .tag{color:var(--muted);font-size:1.05rem;max-width:560px}
+.cta-row{margin:20px 0 6px}
+nav{max-width:860px;margin:0 auto;padding:14px 20px;display:flex;flex-wrap:wrap;gap:8px}
+nav a{color:var(--text);text-decoration:none;font-weight:700;font-size:.9rem;background:var(--surface2);border:1px solid var(--line);padding:9px 16px;border-radius:999px}
+nav a:hover{border-color:var(--amber)}
+main{max-width:860px;margin:0 auto;padding:18px 16px 90px}
+.hero{position:relative;border-radius:24px;overflow:hidden;background:linear-gradient(135deg,#3a2a20 0%,#5c453b 45%,#995f45 100%);min-height:260px;display:flex;align-items:flex-end;margin-bottom:20px}
+.hero-icon{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:96px;opacity:.9}
+.hero-rating{position:absolute;top:14px;left:14px;background:rgba(4,4,5,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff;font-weight:800;font-size:.9rem;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.18)}
+.hero-glass{position:relative;width:100%;background:rgba(4,4,5,.55);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid rgba(255,255,255,.15);padding:16px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.hero-glass strong{display:block;font-size:1.25rem;font-weight:800}
+.hero-glass span{color:#d8d3d1;font-size:.92rem}
+.hero-glass .from{text-align:right;white-space:nowrap}
+.hero-glass .from b{color:var(--yellow);font-size:1.1rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:24px;margin-bottom:20px}
+.card h2{color:var(--text);font-size:1.35rem;font-weight:800;padding-bottom:10px;margin-bottom:14px;border-bottom:2px solid var(--terra)}
+.info p{margin:8px 0;color:#cfcbc9}
+.info a{color:var(--amber)}
+.btn{display:inline-block;background:var(--yellow);color:#141414;padding:14px 26px;border-radius:999px;text-decoration:none;font-weight:800;border:0;cursor:pointer;font-size:1rem}
+.btn:hover{opacity:.92}
+.btn-ghost{background:var(--surface2);color:var(--text);border:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.chip{background:var(--surface2);color:var(--text);border:1px solid var(--line);padding:9px 18px;border-radius:999px;font-weight:700;font-size:.92rem;cursor:pointer;font-family:inherit}
+.chip.active{background:var(--yellow);color:#141414;border-color:var(--yellow)}
+.search{width:100%;padding:13px 20px;border-radius:999px;border:1px solid var(--line);background:var(--surface2);color:var(--text);font-size:1rem;margin-bottom:16px;font-family:inherit}
+.search::placeholder{color:var(--muted)}
+table{width:100%;border-collapse:collapse}
+td{padding:12px 4px;border-bottom:1px solid var(--line);color:var(--text)}
+td:last-child{text-align:right;font-weight:800;white-space:nowrap;color:var(--amber)}
+.badge{font-size:.72rem;background:var(--surface2);border:1px solid var(--terra);border-radius:999px;padding:3px 9px;color:#d8a184;font-weight:700}
+.badge-ok{background:#1e2b22;border-color:#2e7d4f;color:#7bc796}
+label{display:block;font-weight:700;margin:14px 0 5px;color:var(--text)}
+input,select,textarea{width:100%;padding:13px 16px;border:1px solid var(--line);border-radius:14px;font-size:1rem;background:var(--surface2);color:var(--text);font-family:inherit}
+input[type="date"]{color-scheme:dark}
+.note{font-size:.9rem;color:var(--muted)}
+.wa-float{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.5);z-index:10}
+footer{text-align:center;color:var(--muted);padding:20px;font-size:.9rem}
+@media(max-width:600px){header h1{font-size:1.9rem} .hero{min-height:220px} .hero-icon{font-size:72px}}
+</style>
+</head>
+<body>
+<header>
+<p class="hello">Olá, tudo bem?</p>
+<h1>Agende seu corte<br><span>na SantaFé Barbearia</span></h1>
+<p class="tag">Barbearia do Jardim Planalto — agende e venha</p>
+<p class="cta-row"><a class="btn" href="#agendar">Agendar agora</a></p>
+</header>
+<nav><a href="#servicos">Serviços</a><a href="#agendar">Agendar</a><a href="#login">Entrar</a><a href="#contato">Contato</a></nav>
+<main>
+<section class="hero" aria-label="Destaque da barbearia">
+<span class="hero-rating">★ sem nota</span>
+<div class="hero-icon">💈</div>
+<div class="hero-glass"><div><strong>SantaFé Barbearia</strong><span>Jardim Planalto • Sorocaba - SP</span></div><div class="from">a partir de<br><b>R$ 15</b></div></div>
+</section>
+<section class="card" id="servicos">
+<h2>Serviços e preços</h2>
+<div class="chips">
+<button class="chip active" type="button" data-cat="todos" onclick="filtrarCategoria(this)">Todos</button>
+<button class="chip" type="button" data-cat="corte" onclick="filtrarCategoria(this)">Corte</button>
+<button class="chip" type="button" data-cat="barba" onclick="filtrarCategoria(this)">Barba</button>
+<button class="chip" type="button" data-cat="coloração" onclick="filtrarCategoria(this)">Coloração</button>
+</div>
+<input class="search" id="busca-servico" type="search" placeholder="Buscar serviço..." oninput="filtrarServicos()">
+<table id="tabela-servicos">
+<tr data-svc="corte masculino"><td>Corte masculino <span class="badge">a confirmar</span></td><td>R$ 45</td></tr>
+<tr data-svc="barba"><td>Barba <span class="badge">a confirmar</span></td><td>R$ 35</td></tr>
+<tr data-svc="corte + barba"><td>Corte + Barba <span class="badge">a confirmar</span></td><td>R$ 70</td></tr>
+<tr data-svc="sobrancelha"><td>Sobrancelha <span class="badge">a confirmar</span></td><td>R$ 15</td></tr>
+
+</table>
+<p id="sem-servico" class="note" hidden>Nenhum serviço dessa categoria listado aqui — confirme pelo WhatsApp.</p>
+<p class="note">Valores marcados “a confirmar” são estimativas típicas e podem ser editados pelo dono da barbearia neste arquivo.</p>
+</section>
+<section class="card" id="login">
+<h2>Entrar / Criar conta</h2>
+<p>Faça login para agendar mais rápido e acompanhar seus horários.</p>
+<p style="margin:14px 0"><button class="btn" type="button" onclick="loginGoogle()">Entrar com Google</button>
+<button class="btn btn-ghost" type="button" onclick="loginEmail()">Entrar com e-mail</button></p>
+<p id="login-msg" class="note"></p>
+<p class="note">O login usa o Firebase do dono da barbearia. Sem a configuração, os botões mostram um aviso — veja o bloco CONFIG_FIREBASE no código desta página.</p>
+</section>
+<section class="card" id="agendar">
+<h2>Agendar horário</h2>
+<p>Preencha e confirme: seu pedido vai direto para o WhatsApp da barbearia.</p>
+<form id="form-agendar" onsubmit="return enviarAgendamento(event)">
+<label for="nome">Seu nome</label>
+<input id="nome" required placeholder="Ex.: Carlos Silva">
+<label for="servico">Serviço</label>
+<select id="servico"><option>Corte masculino — R$ 45</option><option>Barba — R$ 35</option><option>Corte + Barba — R$ 70</option><option>Sobrancelha — R$ 15</option></select>
+<label for="data">Data</label>
+<input id="data" type="date" required>
+<label for="hora">Hora</label>
+<select id="hora"><option>09:00</option><option>09:30</option><option>10:00</option><option>10:30</option><option>11:00</option><option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option><option>18:00</option><option>19:00</option></select>
+<label for="obs">Observação (opcional)</label>
+<textarea id="obs" rows="2" placeholder="Ex.: quero degradê baixo"></textarea>
+<p style="margin-top:16px"><button class="btn" type="submit">Confirmar agendamento no WhatsApp</button></p>
+</form>
+<p id="agendar-msg" class="note"></p>
+</section>
+<section class="card info" id="contato">
+<h2>Sobre a barbearia</h2>
+<p>Barbearia de bairro na Av. Ipanema, no Jardim Planalto.</p>
+<p>📍 <strong>Endereço:</strong> Av. Ipanema, 1830 — Jardim Planalto, Sorocaba - SP, CEP 18070-631</p>
+<p>📞 <strong>Telefone / WhatsApp:</strong> <a href="https://wa.me/5515998462372">(15) 99846-2372</a></p>
+<p>🕐 <strong>Horário:</strong> Seg: 10h às 21h • Ter a Sex: 9h às 19h • Sáb: a confirmar</p>
+<p>⭐ <strong>Avaliação:</strong> Sem nota publicada nas fontes consultadas</p>
+<p class="note">Fonte dos dados: Fresha / SorocabaFácil — Av. Ipanema, 1830 e (15) 99846-2372; agendamento de terceiros em bestbarbers.app (não é site próprio). Preços sem a marca “confirmado” são valores típicos de Sorocaba — confirme com a barbearia.</p>
+<p style="margin-top:14px"><a class="btn" href="https://wa.me/5515998462372?text=Ol%C3%A1%2C%20quero%20agendar%20um%20hor%C3%A1rio!">Chamar no WhatsApp</a></p>
+</section>
+</main>
+<a class="wa-float" href="https://wa.me/5515998462372?text=Ol%C3%A1%2C%20quero%20agendar%20um%20hor%C3%A1rio!" aria-label="WhatsApp da barbearia">✆</a>
+<footer>SantaFé Barbearia — Sorocaba - SP • Site de demonstração • Agendamento via WhatsApp (15) 99846-2372</footer>
+<script>
+/* ============================================================
+   CONFIG_FIREBASE — LEIA ANTES DE PUBLICAR
+   Para o login com Google / e-mail funcionar, o dono da
+   barbearia precisa:
+   1) Criar um projeto gratuito em https://console.firebase.google.com
+   2) Ativar Authentication > Google e E-mail/Senha
+   3) Copiar a config do projeto (Configurações > Seus apps > Web)
+      e colar os valores abaixo, no lugar dos "SUA_..." / "SEU_...".
+   4) Incluir os SDKs do Firebase (firebase-app + firebase-auth)
+      e trocar as funções loginGoogle()/loginEmail() pela
+      implementação real com firebase.auth().
+   Sem essa config, os botões de login mostram o aviso
+   "Login ainda não configurado — cole sua config do Firebase".
+   ============================================================ */
+const CONFIG_FIREBASE = {
+  apiKey: "SUA_API_KEY",
+  authDomain: "SEU-PROJETO.firebaseapp.com",
+  projectId: "SEU-PROJETO",
+  storageBucket: "SEU-PROJETO.appspot.com",
+  messagingSenderId: "SEU_MESSAGING_SENDER_ID",
+  appId: "SEU_APP_ID"
+};
+const WHATSAPP_NUMERO = "5515998462372"; // só dígitos, com DDI 55 — verificado na fonte citada na página
+function firebaseConfigurado() {
+  return CONFIG_FIREBASE.apiKey && CONFIG_FIREBASE.apiKey !== "SUA_API_KEY";
+}
+function loginGoogle() {
+  var m = document.getElementById("login-msg");
+  if (!firebaseConfigurado()) { m.textContent = "Login ainda não configurado — cole sua config do Firebase"; return; }
+  m.textContent = "Login com Google: configure o Firebase Auth para ativar.";
+}
+function loginEmail() {
+  var m = document.getElementById("login-msg");
+  if (!firebaseConfigurado()) { m.textContent = "Login ainda não configurado — cole sua config do Firebase"; return; }
+  var email = prompt("Digite seu e-mail:");
+  if (email) m.textContent = "Login com e-mail (" + email + "): configure o Firebase Auth para ativar.";
+}
+function enviarAgendamento(e) {
+  e.preventDefault();
+  var nome = document.getElementById("nome").value.trim();
+  var servico = document.getElementById("servico").value;
+  var data = document.getElementById("data").value;
+  var hora = document.getElementById("hora").value;
+  var obs = document.getElementById("obs").value.trim();
+  if (!nome || !data) { document.getElementById("agendar-msg").textContent = "Preencha nome e data."; return false; }
+  var partes = data.split("-");
+  var dataBR = partes[2] + "/" + partes[1] + "/" + partes[0];
+  var texto = "Olá, SantaFé Barbearia! Quero agendar um horário.%0A%0ANome: " + encodeURIComponent(nome) + "%0AServiço: " + encodeURIComponent(servico) + "%0AData: " + encodeURIComponent(dataBR) + "%0AHora: " + encodeURIComponent(hora) + (obs ? "%0AObservação: " + encodeURIComponent(obs) : "");
+  window.open("https://wa.me/" + WHATSAPP_NUMERO + "?text=" + texto, "_blank");
+  document.getElementById("agendar-msg").textContent = "Abrindo o WhatsApp da barbearia com seu agendamento pronto para enviar.";
+  return false;
+}
+function filtrarServicos() {
+  var busca = (document.getElementById("busca-servico").value || "").toLowerCase();
+  var cat = "todos";
+  var ativo = document.querySelector(".chip.active");
+  if (ativo) cat = ativo.getAttribute("data-cat");
+  var linhas = document.querySelectorAll("#tabela-servicos tr");
+  var visiveis = 0;
+  linhas.forEach(function(tr) {
+    var nome = (tr.getAttribute("data-svc") || "").toLowerCase();
+    var ok = (cat === "todos" || nome.indexOf(cat) !== -1) && (busca === "" || nome.indexOf(busca) !== -1);
+    tr.style.display = ok ? "" : "none";
+    if (ok) visiveis++;
+  });
+  document.getElementById("sem-servico").hidden = visiveis !== 0;
+}
+function filtrarCategoria(btn) {
+  document.querySelectorAll(".chip").forEach(function(c) { c.classList.remove("active"); });
+  btn.classList.add("active");
+  filtrarServicos();
+}
+document.getElementById("data").min = new Date().toISOString().split("T")[0];
+</script>
+</body>
+</html>
